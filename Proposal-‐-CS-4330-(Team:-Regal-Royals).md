@@ -1,6 +1,7 @@
 **Project name:** CS 4330 Data Science Project
 
-**Team info:** (1) Name: Shinhyuk Park Contact: spark43@angelo.edu
+**Team info:** 
+               (1) Name: Shinhyuk Park Contact: spark43@angelo.edu
                
                (2) Name: Devin Dupree  Contact: ddupree@angelo.edu
                
