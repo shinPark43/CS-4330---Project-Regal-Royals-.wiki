@@ -33,4 +33,5 @@ The dataset contains 205,440 entries of vehicles registered across the state, an
 3. We will study the "Model Year" column to track how EV ownership has increased over time. This will allow us to see when EV adoption started to rise and help predict how it might continue to grow in the future.
 
 
-**References:** Related work, studies, links, etc. relating your your project.
+**References:** 
+
