@@ -1,4 +1,4 @@
-**Project name:** Analyzing EV Adoption Trends
+**Project name:** Analyzing EV Adoption Trends in Washington
 
 **Team info:**  
 * Name: Shinhyuk Park Contact: spark43@angelo.edu 
