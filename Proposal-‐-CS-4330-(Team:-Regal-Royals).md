@@ -1,9 +1,9 @@
 **Project name:** Analyzing EV Adoption Trends in Washington
 
 **Team info:**  
-* Name: Shinhyuk Park     Contact: spark43@angelo.edu 
-* Name: Devin Dupree      Contact: ddupree@angelo.edu 
-* Name: Samnang Pech      Contact: spech@angelo.edu
+* Name: Shinhyuk Park     || Contact: spark43@angelo.edu 
+* Name: Devin Dupree      || Contact: ddupree@angelo.edu 
+* Name: Samnang Pech      || Contact: spech@angelo.edu
 
 **Project description:** 
 
