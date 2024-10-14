@@ -41,4 +41,3 @@ Jabbari, P., Khaloei, M., & MacKenzie, D. (2018). Locating fast charging station
 
 Qadir, S. A., Ahmad, F., Al-Wahedi, A. M. A. B., Iqbal, A., & Ali, A. (2024). Navigating the complex realities of electric vehicle adoption: A comprehensive study of government strategies, policies, and incentives. Energy Strategy Reviews, 101379.[ https://doi.org/10.1016/j.esr.2024.101379](https://doi.org/10.1016/j.esr.2024.101379)
 
-Vega-Perkins, J., Newell, J. P., & Keoleian, G. (2023). Mapping electric vehicle impacts: Greenhouse gas emissions, fuel costs, and energy justice in the United States. Environmental Research Letters, 18(1), 014027. https://doi.org/10.1088/1748-9326/aca4e6
