@@ -1,4 +1,4 @@
-# Project name: CS 4330 Data Science Project
+Project name: CS 4330 Data Science Project
 Team info: Name, members, contact
 Project description: Explain the project goal in a paragraph (what problem are you trying to solve, what good you are trying to bring to users, etc.)
 Dataset: Explain your dataset(s), size, features, who provided, purpose, etc.
