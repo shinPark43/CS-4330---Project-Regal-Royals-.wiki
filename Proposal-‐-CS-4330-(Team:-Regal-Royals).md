@@ -45,3 +45,5 @@ Jabbari, P., Khaloei, M., & MacKenzie, D. (2018). Locating fast charging station
 
 Qadir, S. A., Ahmad, F., Al-Wahedi, A. M. A. B., Iqbal, A., & Ali, A. (2024). Navigating the complex realities of electric vehicle adoption: A comprehensive study of government strategies, policies, and incentives. Energy Strategy Reviews, 101379.[ https://doi.org/10.1016/j.esr.2024.101379](https://doi.org/10.1016/j.esr.2024.101379)
 
+Vishwakarma, Pankaj. “Investigating Consumers’ Adoption of Electric Vehicles: A Perceived Value-Based Perspective.” Marketing Intelligence & Planning, vol. 42, no. 6, July 2024, pp. 1028–51. EBSCOhost, https://doi.org/10.1108/MIP-05-2023-0228.
+
