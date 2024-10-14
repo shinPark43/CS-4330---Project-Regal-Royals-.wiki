@@ -24,6 +24,13 @@ This dataset contains detailed information about electric vehicles (EVs) registe
 
 The dataset contains 205,440 entries of vehicles registered across the state, and includes 17 columns with specific details about each vehicle. It was provided from "data.wa.gov". The main purpose of the dataset is to help analyze how electric vehicles are distributed across different regions, how popular they are, and which models are most commonly used. This information can be used by policymakers, businesses, and researchers to understand trends in EV adoption and support planning for future infrastructure, such as charging stations.
 
-**Project details:** How do you plan to use the dataset(s) in your project towards the project goals. Give a list of items to-do.
+**Project details:**
+
+1. We will analyze how EVs are distributed across different regions of Washington, such as counties, cities, postal codes, and legislative districts. By doing this, we can identify areas with high EV adoption and areas that might need more support for cleaner transportation.
+
+2. Using the location data (cities, counties, and vehicle coordinates), we will create maps to visually show where EVs are most and least common in Washington. This will help us better understand how EV ownership varies across the state.
+
+3. We will study the "Model Year" column to track how EV ownership has increased over time. This will allow us to see when EV adoption started to rise and help predict how it might continue to grow in the future.
+
 
 **References:** Related work, studies, links, etc. relating your your project.
