@@ -14,9 +14,14 @@
 3. Market Analysis of EV Makes and Models: Lastly, we will examine the popularity of different EV brands and models. We will analyze which makes and models are most popular and how this varies in different regions of Washington. This analysis will provide insights into consumer preferences and market trends for electric vehicles.
 
 
-**Dataset:** 
+**Dataset:**
+
+Dataset Name: Electric Vehicle Population Data
+
+Size: 205440 + 17 features 
 
 This dataset contains detailed information about electric vehicles (EVs) registered in Washington State. It includes various features such as the vehicle's make, model, year of manufacture, type (whether it’s fully electric or a hybrid), and its electric range. Additionally, it provides geographical information like the city, county, postal code, and even the precise location (latitude and longitude) of the vehicle. Other data points include eligibility for clean energy incentives, the vehicle's base price (MSRP), and the electric utility company serving the area where the car is located.
+
 The dataset contains 205,440 entries of vehicles registered across the state, and includes 17 columns with specific details about each vehicle. It was provided from "data.wa.gov". The main purpose of the dataset is to help analyze how electric vehicles are distributed across different regions, how popular they are, and which models are most commonly used. This information can be used by policymakers, businesses, and researchers to understand trends in EV adoption and support planning for future infrastructure, such as charging stations.
 
 **Project details:** How do you plan to use the dataset(s) in your project towards the project goals. Give a list of items to-do.
