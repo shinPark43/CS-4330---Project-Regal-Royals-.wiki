@@ -1,4 +1,4 @@
-**Project name:** CS 4330 Data Science Project
+**Project name:** Analyzing EV Adoption Trends
 
 **Team info:**  
 * Name: Shinhyuk Park Contact: spark43@angelo.edu 
