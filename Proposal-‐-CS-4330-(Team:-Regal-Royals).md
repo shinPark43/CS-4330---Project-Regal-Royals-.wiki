@@ -35,7 +35,11 @@ The dataset contains 205,440 entries of vehicles registered across the state, an
 
 **References:** 
 
+Choo, Seen Yee, et al. “Predicting Electric Vehicles Adoption: A Synthesis of Perceived Risk, Benefit and the NORM Activation Model.” Research in Transportation Business & Management, vol. 56, Oct. 2024. EBSCOhost, https://doi.org/10.1016/j.rtbm.2024.101183.
+
 Esmaili, A., Oshanreh, M. M., Naderian, S., MacKenzie, D., & Chen, C. (2024). Assessing the spatial distributions of public electric vehicle charging stations with emphasis on equity considerations in King County, Washington. Sustainable Cities and Society, 105409.[ https://doi.org/10.1016/j.scs.2024.105409](https://doi.org/10.1016/j.scs.2024.105409)
+
+Higueras-Castillo, Elena, et al. “Factors Affecting Adoption Intention of Electric Vehicle: A Cross-Cultural Study.” Environment, Development and Sustainability: A Multidisciplinary Approach to the Theory and Practice of Sustainable Development, Sept. 2023, pp. 1–37. EBSCOhost, https://doi.org/10.1007/s10668-023-03865-y.
 
 Jabbari, P., Khaloei, M., & MacKenzie, D. (2018). Locating fast charging stations for safe and reliable intercity electric vehicle travel in Washington (Final Project Report). Pacific Northwest Transportation Consortium (PacTrans), University of Washington.[ https://rosap.ntl.bts.gov/view/dot/63403/dot_63403_DS1.pdf](https://rosap.ntl.bts.gov/view/dot/63403/dot_63403_DS1.pdf)
 
