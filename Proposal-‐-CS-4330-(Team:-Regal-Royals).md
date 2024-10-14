@@ -1,6 +1,9 @@
 **Project name:** CS 4330 Data Science Project
 
-**Team info:**  * * * Name: Shinhyuk Park Contact: spark43@angelo.edu Name: Devin Dupree  Contact: ddupree@angelo.edu Name: Samnang Pech  Contact: spech@angelo.edu
+**Team info:**  
+* Name: Shinhyuk Park Contact: spark43@angelo.edu 
+* Name: Devin Dupree  Contact: ddupree@angelo.edu 
+* Name: Samnang Pech  Contact: spech@angelo.edu
 
 **Project description:** Explain the project goal in a paragraph (what problem are you trying to solve, what good you are trying to bring to users, etc.)
 
