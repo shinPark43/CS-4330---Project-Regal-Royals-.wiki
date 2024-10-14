@@ -16,7 +16,7 @@
 
 **Dataset:**
 
-Dataset Name: Electric Vehicle Population Data
+Name: Electric Vehicle Population Data
 
 Size: 205440 + 17 features 
 
